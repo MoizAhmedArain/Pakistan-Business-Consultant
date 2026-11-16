@@ -1,0 +1,124 @@
+/* HeroSection Styles */
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  background-color: #082d50;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.hero__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.hero__heading {
+  font-family: 'Poppins', 'Rubik', Arial, sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+  margin: 0 0 20px 0;
+  max-width: 580px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.hero__subtext {
+  font-family: 'Poppins', 'Rubik', Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.90);
+  line-height: 1.7;
+  margin: 0 0 36px 0;
+  max-width: 540px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.25);
+}
+
+.hero__actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero__btn {
+  display: inline-block;
+  padding: 13px 34px;
+  font-family: 'Poppins', 'Rubik', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.hero__btn--primary {
+  background-color: #2ea8b5;
+  color: #ffffff;
+  border: 2px solid #2ea8b5;
+}
+
+.hero__btn--primary:hover {
+  background-color: #247f8a;
+  border-color: #247f8a;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(46, 168, 181, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 320px;
+  }
+
+  .hero__inner {
+    padding: 50px 24px;
+  }
+
+  .hero__heading {
+    font-size: 26px;
+    max-width: 100%;
+  }
+
+  .hero__subtext {
+    font-size: 13.5px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 280px;
+  }
+
+  .hero__inner {
+    padding: 40px 16px;
+  }
+
+  .hero__heading {
+    font-size: 22px;
+  }
+
+  .hero__subtext {
+    font-size: 13px;
+  }
+
+  .hero__btn {
+    padding: 11px 24px;
+    font-size: 12px;
+  }
+
+}

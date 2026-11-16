@@ -1,0 +1,131 @@
+/* DropdownMenu Styles */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 260px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  border-top: 2px solid #2ea8b5;
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+  z-index: 9999;
+  animation: fadeInDown 0.18s ease;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-item {
+  position: relative;
+}
+
+.dropdown-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 18px;
+  color: #222222;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: 'Poppins', 'Rubik', Arial, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.dropdown-item:last-child .dropdown-link {
+  border-bottom: none;
+}
+
+.dropdown-link:hover {
+  background-color: #f0f8fa;
+  color: #2ea8b5;
+}
+
+.submenu-arrow {
+  font-size: 12px;
+  margin-left: 8px;
+  color: #888;
+}
+
+/* Submenu (nested) */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  min-width: 240px;
+  background-color: #ffffff;
+  box-shadow: 4px 4px 16px rgba(0, 0, 0, 0.12);
+  border-top: 2px solid #2ea8b5;
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+  z-index: 10000;
+}
+
+.has-submenu:hover .submenu {
+  display: block;
+}
+
+.submenu-item {
+  /* inherits */
+}
+
+.submenu-link {
+  display: block;
+  padding: 9px 18px;
+  color: #222222;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: 'Poppins', 'Rubik', Arial, sans-serif;
+  text-decoration: none;
+  border-bottom: 1px solid #f2f2f2;
+  transition: background-color 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.submenu-link:hover {
+  background-color: #f0f8fa;
+  color: #2ea8b5;
+}
+
+/* Mobile dropdown */
+.dropdown-menu--mobile {
+  position: static;
+  box-shadow: none;
+  border-top: none;
+  border-left: 3px solid #2ea8b5;
+  background-color: #f8fdfe;
+  animation: none;
+  margin-left: 10px;
+}
+
+.dropdown-menu--mobile .dropdown-link {
+  font-size: 13px;
+  padding: 8px 14px;
+}
+
+.dropdown-menu--mobile .submenu {
+  position: static;
+  box-shadow: none;
+  border-top: none;
+  border-left: 3px solid #e0e0e0;
+  background-color: #f4fafb;
+  margin-left: 10px;
+}
+
+.dropdown-menu--mobile .submenu.submenu--open {
+  display: block;
+}

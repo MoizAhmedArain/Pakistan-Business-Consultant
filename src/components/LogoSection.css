@@ -1,0 +1,93 @@
+/* LogoSection Styles */
+.logo-section {
+  background-color: #ffffff;
+  width: 100%;
+  padding: 40px 0;
+}
+
+.logo-section__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-section__logo-wrap {
+  flex-shrink: 0;
+}
+
+.logo-section__logo-link {
+  display: block;
+  text-decoration: none;
+}
+
+.logo-section__img {
+  width: 90px;
+  height: auto;
+  display: block;
+}
+
+.logo-section__text-wrap {
+  flex: 1;
+}
+
+.logo-section__company-link {
+  text-decoration: none;
+}
+
+.logo-section__company-name {
+  font-family: 'Poppins', 'Rubik', Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 1.5px;
+  margin: 0 0 4px 0;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.logo-section__tagline {
+  font-family: 'Poppins', 'Rubik', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: #2ea8b5;
+  letter-spacing: 1.2px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .logo-section__inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .logo-section__img {
+    width: 70px;
+  }
+
+  .logo-section__company-name {
+    font-size: 15px;
+    letter-spacing: 0.8px;
+  }
+
+  .logo-section__tagline {
+    font-size: 9px;
+    letter-spacing: 0.8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-section__company-name {
+    font-size: 13px;
+  }
+
+  .logo-section__tagline {
+    font-size: 8.5px;
+  }
+}
