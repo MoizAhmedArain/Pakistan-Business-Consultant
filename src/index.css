@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* index.css - minimal global reset */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -6,4 +7,61 @@
 body {
   margin: 0;
   padding: 0;
+=======
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Rubik", Arial, sans-serif;
+  --font-body: "Rubik", "Poppins", Arial, sans-serif;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+
+  --color-navy-900: #0B1A56;
+  --color-navy-800: #11246D;
+  --color-brand-blue: #0088CC;
+  --color-brand-blue-hover: #0073AA;
+  --color-brand-blue-dark: #005177;
+  --color-nav-active: #1A8CFF;
+  --color-link-blue: #3366FF;
+  --color-cyan-rail: #5BC0DE;
+  --color-nav-surface: #F4F6F9;
+  --color-text-primary: #000000;
+  --color-text-muted: #666666;
+  --color-text-meta: #9B9EA8;
+  --color-whatsapp: #49E670;
+  --color-whatsapp-cta: #4F6ACA;
+  --color-badge-alert: #DD0000;
+
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.08);
+  --shadow-widget: 0 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+:root {
+  --color-navy-900: #0B1A56;
+  --color-brand-blue: #0088CC;
+  --color-brand-blue-hover: #0073AA;
+  --color-nav-active: #1A8CFF;
+  --color-link-blue: #3366FF;
+  --color-cyan-rail: #5BC0DE;
+  --color-bg-page: #FFFFFF;
+  --color-bg-nav: #F4F6F9;
+  --color-text-primary: #000000;
+  --color-text-muted: #666666;
+  --color-text-meta: #9B9EA8;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-bg-page);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+>>>>>>> 0979a89 (v3)
 }
