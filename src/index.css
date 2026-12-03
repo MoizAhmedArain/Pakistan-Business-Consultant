@@ -1,13 +1,3 @@
-<<<<<<< HEAD
-/* index.css - minimal global reset */
-*, *::before, *::after {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  padding: 0;
-=======
 @import "tailwindcss";
 
 @theme {
@@ -63,5 +53,4 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-sans);
->>>>>>> 0979a89 (v3)
 }

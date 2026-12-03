@@ -1,18 +1,3 @@
-<<<<<<< HEAD
-import React from 'react';
-import Header from './components/Header';
-import HeroSection from './components/HeroSection';
-import './App.css';
-
-function App() {
-  return (
-    <div className="app">
-      <Header />
-      <main className="app__main">
-        <HeroSection />
-        {/* Additional homepage sections can be added here in future phases */}
-      </main>
-=======
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Layout from './components/layout/Layout';
@@ -64,14 +49,10 @@ function RouteFallback() {
   return (
     <div className="flex min-h-[40vh] items-center justify-center py-16">
       <div className="h-8 w-8 animate-spin rounded-full border-4 border-[var(--color-brand-blue)] border-t-transparent" aria-label="Loading page" />
->>>>>>> 0979a89 (v3)
     </div>
   );
 }
 
-<<<<<<< HEAD
-export default App;
-=======
 function getPageElement(route) {
   switch (route.path) {
     case '/about-business-consultants-in-karach/':
@@ -131,4 +112,3 @@ export default function App() {
     </BrowserRouter>
   );
 }
->>>>>>> 0979a89 (v3)
